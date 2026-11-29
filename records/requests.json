@@ -1,0 +1,31 @@
+[
+  {
+    "id": "personal-1",
+    "person": "s3",
+    "items": [
+      "pay-r1",
+      "pay-r2",
+      "shift-t"
+    ],
+    "requested_at": 33,
+    "confirmed_at": 36
+  },
+  {
+    "id": "company-1",
+    "organization": "farm-x",
+    "by": "s3",
+    "items": [
+      "pay-r1",
+      "pay-r2"
+    ],
+    "requested_at": 32
+  },
+  {
+    "id": "receipt-old",
+    "request": "personal-1",
+    "items": [
+      "shift-t"
+    ],
+    "released_at": 39
+  }
+]

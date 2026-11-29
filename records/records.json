@@ -1,0 +1,30 @@
+[
+  {
+    "id": "pay-r1",
+    "owner": "s3",
+    "member": "farm-x",
+    "version": "r1",
+    "retention_end": 60
+  },
+  {
+    "id": "pay-r2",
+    "owner": "s3",
+    "member": "farm-x",
+    "version": "r2",
+    "retention_end": 63
+  },
+  {
+    "id": "shift-t",
+    "owner": "s3",
+    "member": "farm-x",
+    "version": "r1",
+    "retention_end": 65
+  },
+  {
+    "id": "hold-r1",
+    "record": "pay-r1",
+    "reason": "claim-09",
+    "active_from": 43,
+    "released_at": 61
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "former-staff",
+    "member": "farm-x",
+    "person": "s3",
+    "work_end": 40
+  },
+  {
+    "id": "subject-w",
+    "person": "s3",
+    "proof": "front-desk",
+    "verified_from": 41,
+    "until": 70
+  },
+  {
+    "id": "contact-new",
+    "member": "farm-x",
+    "person": "s7",
+    "from_minute": 40
+  },
+  {
+    "id": "reviewer",
+    "person": "trust-u",
+    "role": "custodian"
+  }
+]
